@@ -1,0 +1,35 @@
+<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Site.Master.cs" Inherits="EUCGarage.SiteMaster" %>
+<!DOCTYPE html>
+<html lang="en">
+<head runat="server">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>EUC Garage</title>
+    <link href="Content/site.css" rel="stylesheet" />
+    <asp:ContentPlaceHolder ID="HeadContent" runat="server" />
+</head>
+<body>
+    <form id="mainForm" runat="server">
+        <header class="topbar">
+            <div class="topbar-inner">
+                <a class="brand" href="Home.aspx"><span class="brand-mark">E</span> EUC<span>GARAGE</span></a>
+                <div class="account">
+                    <div class="account-text"><span><asp:Literal ID="AccountName" runat="server" Mode="Encode" /></span><small><asp:Literal ID="AccountRole" runat="server" Mode="Encode" /></small></div>
+                    <asp:Button ID="LogoutButton" runat="server" Text="Logout" CssClass="button logout" CausesValidation="false" OnClick="LogoutButton_Click" />
+                </div>
+            </div>
+        </header>
+        <div class="workspace">
+            <nav class="navigation" aria-label="Garage navigation">
+                <asp:HyperLink ID="HomeLink" runat="server" NavigateUrl="~/Home.aspx" CssClass="nav-link" Text="Dashboard" />
+                <asp:HyperLink ID="CollectionLink" runat="server" NavigateUrl="~/Collection.aspx" CssClass="nav-link" Text="Collection" />
+                <asp:HyperLink ID="MaintenanceLink" runat="server" NavigateUrl="~/Maintenance.aspx" CssClass="nav-link" Text="Maintenance" />
+                <asp:HyperLink ID="WorkshopLink" runat="server" NavigateUrl="~/Workshop.aspx" CssClass="nav-link" Text="Workshop" />
+                <asp:Panel ID="RestrictedNote" runat="server" CssClass="nav-note">Maintenance and Workshop are available to administrators only.</asp:Panel>
+            </nav>
+            <main class="main-content"><asp:ContentPlaceHolder ID="MainContent" runat="server" /></main>
+        </div>
+        <footer class="footer">EUC Garage · CSE213 Web Programming · Coursework 2</footer>
+    </form>
+</body>
+</html>

@@ -1,0 +1,6 @@
+<%@ Page Title="Maintenance | EUC Garage" Language="C#" MasterPageFile="~/Site.Master" %>
+<asp:Content ID="MaintenanceContent" ContentPlaceHolderID="MainContent" runat="server">
+    <div class="page-heading"><div><p class="eyebrow">ADMINISTRATION</p><h1>Maintenance</h1><p class="muted">View the completed and upcoming car services.</p></div></div>
+    <section class="panel"><h2>Service schedule</h2><div class="table-wrap"><table><thead><tr><th scope="col">Vehicle</th><th scope="col">Service</th><th scope="col">Date</th><th scope="col">Status</th></tr></thead><tbody><tr><td>Audi A4</td><td>General inspection</td><td>08 Jan 2027</td><td><span class="status planned">Scheduled</span></td></tr><tr><td>Mercedes C220</td><td>Oil and filter change</td><td>12 Dec 2026</td><td><span class="status ready">Completed</span></td></tr><tr><td>BMW 330i</td><td>Tyre inspection</td><td>05 Dec 2026</td><td><span class="status ready">Completed</span></td></tr></tbody></table></div></section>
+    <section class="panel"><h2>Maintenance principles</h2><p>Keep track of services, mileage and upcoming inspections. Follow the service schedule for each car.</p><a class="button secondary" href="Workshop.aspx">View workshop →</a></section>
+</asp:Content>
